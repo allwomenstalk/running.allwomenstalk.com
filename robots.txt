@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://running.allwomenstalk.com/sitemap.xml
