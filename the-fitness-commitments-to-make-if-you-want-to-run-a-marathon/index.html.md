@@ -1,12 +1,12 @@
 ---
-title: "The 7️⃣ Greatest Fitness Commitments to Make for People Running a Marathon ..."
+title: "The Greatest Fitness Commitments to Make for People Running a Marathon ..."
 description: "The Time; The Shoes; The Weather; The Race; The Gear"
 url: "https://running.allwomenstalk.com/the-fitness-commitments-to-make-if-you-want-to-run-a-marathon/"
 category: "running"
 last_updated: "2026-12-15"
 ---
 
-# The 7️⃣ Greatest Fitness Commitments to Make for People Running a Marathon ...
+# The Greatest Fitness Commitments to Make for People Running a Marathon ...
 
 As soon as I told my trainer I wanted to run a marathon, she told me there were a few commitments I'd have to make right away. Some of them made total sense, but some were a surprise. Here's what she said...
 

@@ -1,12 +1,12 @@
 ---
-title: "The 10 Minute ⏲ Strength Training Workout for Runners ..."
+title: "The 10 Minute Strength Training Workout for Runners ..."
 description: "If you love to run, it isn't the only form of exercise that you should be getting. There are workouts you should be doing to prepare yourself for all of that…"
 url: "https://running.allwomenstalk.com/minute-strength-training-workout-for-runners/"
 category: "running"
 last_updated: "2026-12-15"
 ---
 
-# The 10 Minute ⏲ Strength Training Workout for Runners ...
+# The 10 Minute Strength Training Workout for Runners ...
 
 If you love to run, it isn't the only form of exercise that you should be getting. There are workouts you should be doing to prepare yourself for all of that running.
 
